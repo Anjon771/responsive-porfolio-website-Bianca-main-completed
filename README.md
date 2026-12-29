@@ -1,30 +1,20 @@
-# Responsive Portfolio Website Bianca
+# Green Hat
 
-This project is part of a step-by-step YouTube tutorial in which we build a responsive portfolio website Bianca from scratch using HTML, CSS and JavaScript.
+A site for a small web studio. As you scroll, a page is drawn, painted, filled with pictures and put online. It works on phones and computers.
 
-## 🎬 [Watch the Demo & Code](https://youtu.be/JSFIGIA9Zrk) 
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-![preview img](/preview.png) 
+## Run it
 
-## 📌 Project Features
-- Fully responsive portfolio website Bianca (Mobile First Methodology).
-- Clear and semantic HTML structure.
-- Use of CSS variables and modern JavaScript functions.
-- Smooth scrolling between sections.
-- Scroll animations.
-- Compatible with all modern browsers and devices.
+Open `index.html` in a browser. There is nothing to install.
 
-## 📦 Download the resources directly
-1. Click the green **code** button.
-2. Click **Download ZIP**.
-3. Extract the ZIP file and open the project in your code editor.
+## Change it
 
-## 📥 Clone or Fork the repository
-You can **clone** the repository to your local machine or **fork** it in your GitHub account to get all the project's resources.
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
 
-```bash
-# Clone the repository using HTTPS
-git clone https://github.com/bedimcode/responsive-porfolio-website-Bianca.git
-```
+This is a demo. Orders are not sent anywhere.
 
-Designed & developed with ❤️ by **[Bedimcode](https://www.youtube.com/@Bedimcode)** 
+## Source
+
+Based on a tutorial project by Bedimcode (https://youtu.be/JSFIGIA9Zrk). The page, styles and scripts were rewritten; the images come from the original.
